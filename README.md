@@ -25,6 +25,7 @@ Currently: NTT-ME Corporation / AI Property Resilience Business
 - System takeover and operational discovery: architecture, data flow, external-service, and risk mapping
 - Data and workflow operations: validation, finalization rules, recovery, and DLQ replay design
 - Serverless analytics foundations: DynamoDB export, event-driven pipelines, data validation, and BI adoption
+- AWS FinOps and architecture: assess fixed capacity, workload needs, and operational impact
 - Technical requirements and quality gates: turn ambiguous requests into scoped, executable work
 - Software Factory: role-based Agents, specification-driven development, integration tests, isolated test lanes, and dependency-update automation
 
@@ -36,19 +37,21 @@ and software design; I work across frontend, data, infrastructure, and operation
 Delivery includes a validated serverless DWH, Terraform reconciliation, integration tests,
 an isolated release-test lane, and dependency-update testing with Agent-assisted repair.
 
-I delegated remediation verification to AI Agents and defined criteria covering review-comment
-validity, pre-fix reproduction, post-fix and regression tests, evidence, and residual risk.
-I designed approval CI and revised conditions combining severity, blast radius, and verification
-results. Code integration, GitHub merge status, and production release are separate completion
-checks. Evidence coverage and rollout are checked per change; sustained operating gains
-remain unconfirmed.
+I reviewed AWS capacity and cost against actual workload needs, consolidated part of the
+Lambda estate, and proposed on-demand ML execution. The engineering team agreed on the ML
+migration direction. Implementation and billing validation are pending.
+
+I designed and piloted an issue-driven Software Factory for security fixes and defects.
+Agents handle triage and individual verification. Engineers own design decisions, integrated
+verification, and release approval. Approval CI uses severity, blast radius, and test evidence.
+The team took pilot changes through a production release.
 
 I also contributed to team production security delivery and partial containment-path verification,
 and retained the managed runtime after evaluating an alternative against reachability and
 operating costs. Full real-event E2E remains incomplete. Broader browser/local verification
 and release-strategy changes remain proposals, with human ownership of design decisions.
 
-Both résumé editions and their PDFs were updated on November 20, 2026.
+Both résumé editions and their PDFs were updated on December 6, 2026.
 
 ## Document Balance
 

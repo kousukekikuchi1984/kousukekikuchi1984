@@ -4,7 +4,7 @@ Backend / Full-stack Engineer | Software Design, Data Integrity, Architecture
 
 Nishinomiya, Hyogo, Japan · [GitHub](https://github.com/kousukekikuchi1984)
 
-Last updated: November 20, 2026
+Last updated: December 6, 2026
 
 ## Summary
 
@@ -19,10 +19,10 @@ I contributed design/code reviews for a team of about ten and led subprojects of
 
 At NTT-ME, I am an IC responsible for post-transfer system improvement. I restored a serverless
 DWH, completing implementation, infrastructure, and data validation in five working days,
-and reconciled Terraform configuration. I contribute to team security delivery and build
-Agent-assisted implementation and verification, including reproduction-based remediation
-criteria and evidence-based approval. I work across frontend, data, infrastructure,
-and operations as needed.
+and reconciled Terraform configuration. I use workload and response requirements to review
+AWS capacity and operating costs. I designed and piloted a Software Factory that assigns
+issue triage and individual fixes to AI agents, with engineers responsible for design decisions
+and integrated verification. I am pursuing Staff Engineer / Architect roles as an IC.
 
 ## Core Skills
 
@@ -57,7 +57,7 @@ The system uses microservices.
   and data validation took five working days. Validated counts, missing records, duplicates,
   and processing time. Effects on recurring work, SLA reporting, and decisions remain unmeasured.
 
-#### Platform and architecture improvement
+#### AWS cost and architecture review
 
 - Corrected Terraform state/configuration drift, recurring resource recreation, missing
   definitions, and unstable references; verified clean plans without changes and successful applies.
@@ -67,11 +67,22 @@ The system uses microservices.
   PoC work. Delivered an early PoC UI change in about one week, using Cursor for exploration
   and implementation support. Pace changes around colleagues' capacity and project readiness.
 
+- Evaluated Lambda boundaries and Provisioned Concurrency separately, weighing fixed costs
+  against the impact of shared changes. Consolidated part of the Lambda estate and began
+  reducing unnecessary reserved capacity. Savings have yet to be verified against billing.
+
+#### On-demand ML pipeline design
+
+- Reassessed always-on inference against workload frequency and response requirements.
+  Defined how to compare Lambda and on-demand ECS tasks on startup latency, availability,
+  retries, test reproducibility, and cost. The engineering team agreed on the migration
+  direction. Implementation, production migration, and savings validation have yet to start.
+
 #### Security and operational risk
 
 - Contributed architecture and security/release decisions to team production delivery.
-  Implemented image-input restrictions and minimal audit logging. Separately tested
-  sample-event-to-handler and handler-to-blocking paths; full real-event E2E through
+  Implemented image-input restrictions and WAF audit logging. Tested two parts of the
+  GuardDuty-triggered containment flow separately. Full real-event E2E through
   notification and unblocking remains incomplete.
 - Assessed an alternative-runtime draft against vulnerability prerequisites, execution paths,
   and deployment/maintenance costs. Closed the unmerged draft and retained the managed
@@ -79,7 +90,15 @@ The system uses microservices.
 - Enabled Dependabot Reachability and verified read-only data retrieval; assess unknown
   reachability against production dependencies and execution paths.
 
-#### Software Factory and verification
+- Contributed to a team production release of interim authentication and session controls.
+  The long-term fix passed functional verification and awaits release.
+
+#### Software Factory and technical governance
+
+- Review and integration checks limited how quickly parallel fixes could reach production.
+  Designed issue triage and delegated individual fixes and verification to AI agents.
+  Engineers retained design decisions, integrated verification, and release approval.
+  Piloted this process for security fixes and defects and supported a team production release.
 
 - Implemented integration tests, an isolated release-test lane, and a workflow that tests
   dependency updates and uses Cursor to repair failures. Built an assisted-review environment;
@@ -92,10 +111,10 @@ The system uses microservices.
   and verification results. Require module-scoped fixes, integration tests, and PR evidence;
   distinguish approval, GitHub merge status, and production release. Sustained operation
   and review/verification-time gains remain unconfirmed.
-- Piloted role-based Agents. For one DWH, two to three independent generations converged
-  on behavior verified by tests and runtime checks. Identified local overengineering,
-  shared-context, dependency, and coordination issues. Browser E2E, local verification,
-  and release-strategy changes remain at design/proposal stage.
+- Moved requirements and design rationale for concurrent changes into issues and reserved
+  larger decisions for team discussion. After the pilot exposed the cost of verifying
+  large batches, began evaluating batch size, independent verification, and separation
+  of permissions. Browser E2E and local verification remain proposals.
 
 ### YUZURIHA / Engineer, Backend and Platform
 
