@@ -19,6 +19,10 @@ Currently: NTT-ME Corporation / AI Property Resilience Business
 
 ---
 
+## Software Factory projects
+
+[Delegist](https://github.com/kousukekikuchi1984/Delegist) hands a task to a coding agent and leaves a bounded receipt for the host to verify. [Contextist](https://github.com/kousukekikuchi1984/Contextist) keeps objectives, constraints, decisions, and evidence with the work so a replacement agent can pick up where it left off. [Allocist](https://github.com/kousukekikuchi1984/Allocist) is the design for choosing compute under explicit policies for capability, quotas, cost, and security. Each addresses a separate part of the same workflow.
+
 ## Focus Areas
 
 - Mission-critical backend design: correctness, idempotency, re-execution, and auditability
@@ -51,7 +55,11 @@ and retained the managed runtime after evaluating an alternative against reachab
 operating costs. Full real-event E2E remains incomplete. Broader browser/local verification
 and release-strategy changes remain proposals, with human ownership of design decisions.
 
-Both résumé editions and their PDFs were updated on December 6, 2026.
+I used a Lean / Veil proof of concept to find a concurrency counterexample and revise
+the design for preventing duplicate processing. The proposed change is still unmerged.
+I also introduced a handoff ledger to track requests between agents and detect delays.
+
+Both résumé editions and their PDFs were updated on December 10, 2026.
 
 ## Document Balance
 

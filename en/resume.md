@@ -4,7 +4,7 @@ Backend / Full-stack Engineer | Software Design, Data Integrity, Architecture
 
 Nishinomiya, Hyogo, Japan · [GitHub](https://github.com/kousukekikuchi1984)
 
-Last updated: December 6, 2026
+Last updated: December 10, 2026
 
 ## Summary
 
@@ -22,7 +22,9 @@ DWH, completing implementation, infrastructure, and data validation in five work
 and reconciled Terraform configuration. I use workload and response requirements to review
 AWS capacity and operating costs. I designed and piloted a Software Factory that assigns
 issue triage and individual fixes to AI agents, with engineers responsible for design decisions
-and integrated verification. I am pursuing Staff Engineer / Architect roles as an IC.
+and integrated verification. In a Lean / Veil proof of concept, a concurrency counterexample
+informed a design change to prevent duplicate processing. I am pursuing Staff Engineer /
+Architect roles as an IC.
 
 ## Core Skills
 
@@ -90,8 +92,18 @@ The system uses microservices.
 - Enabled Dependabot Reachability and verified read-only data retrieval; assess unknown
   reachability against production dependencies and execution paths.
 
-- Contributed to a team production release of interim authentication and session controls.
-  The long-term fix passed functional verification and awaits release.
+- Contributed to the team rollout of authentication and session improvements and confirmed
+  production deployment of the long-term session management and token refresh changes.
+  Usability requirements are still under review.
+
+#### Shared specifications and formal verification
+
+- Identified how isolated security fixes can widen differences between services. Chose a
+  shared specification for authentication and protection controls, which is still in development.
+- Used Lean / Veil to model message redelivery and concurrency. A counterexample showed
+  that an early return could leave duplicate processing possible. Revised the design to use
+  a lease and evaluated it with a finite model and a race test. The change is unmerged.
+  Model-to-code conformance and formal verification in CI are under consideration.
 
 #### Software Factory and technical governance
 
@@ -99,6 +111,8 @@ The system uses microservices.
   Designed issue triage and delegated individual fixes and verification to AI agents.
   Engineers retained design decisions, integrated verification, and release approval.
   Piloted this process for security fixes and defects and supported a team production release.
+- Introduced a handoff ledger and checks for stalled requests between agents.
+  Long-term operating impact is unmeasured.
 
 - Implemented integration tests, an isolated release-test lane, and a workflow that tests
   dependency updates and uses Cursor to repair failures. Built an assisted-review environment;
@@ -114,7 +128,8 @@ The system uses microservices.
 - Moved requirements and design rationale for concurrent changes into issues and reserved
   larger decisions for team discussion. After the pilot exposed the cost of verifying
   large batches, began evaluating batch size, independent verification, and separation
-  of permissions. Browser E2E and local verification remain proposals.
+  of permissions. Future work includes testing a second executor with the same issue and
+  evidence workflow. Browser E2E and local verification remain proposals.
 
 ### YUZURIHA / Engineer, Backend and Platform
 
@@ -177,6 +192,15 @@ April 2014–January 2016
 
 - Developed Rakuten Check, an O2O service, including internal reporting, test-user features,
   and functionality for a major convenience-store rollout. Improved reporting performance.
+
+## Independent Projects
+
+- [Delegist](https://github.com/kousukekikuchi1984/Delegist) separates agent selection from
+  execution. I built a Rust CLI that runs one turn on a specified coding agent without
+  an extra model call and returns a JSON receipt of at most 384 bytes. It distinguishes
+  completion, failure, and unknown outcomes so the caller can reconcile work before retrying.
+  CI passed on x86_64 and ARM64 for Linux and macOS, and one live Codex smoke test passed.
+  Policy-based compute allocation (Allocist) is a separate concept. Cost savings in regular use remain unmeasured.
 
 ## Education and Training
 
