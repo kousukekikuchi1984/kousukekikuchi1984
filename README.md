@@ -82,5 +82,3 @@ Both résumé editions and their PDFs were updated on December 10, 2026.
   https://qiita.com/kikuchi-yzrh/items/baaab16cc1258e81e476
 - Digdag retry pitfalls and idempotent recovery design  
   https://tech.gunosy.io/entry/escape-from-pitfall
-
-[![Generated with ChatGPT](https://img.shields.io/badge/Generated%20with-ChatGPT-14A06F?style=flat-square&logo=openai&logoColor=white)](https://openai.com)
