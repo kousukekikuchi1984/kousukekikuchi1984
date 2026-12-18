@@ -32,6 +32,10 @@ In one live trial, Grok Bot delegated a change to Codex and independently checke
 | [Delegist](https://github.com/kousukekikuchi1984/Delegist) | Runs one agent turn over ACP and returns a receipt of at most 384 bytes, including an explicit unknown outcome. |
 | [Factorist](https://github.com/kousukekikuchi1984/Factorist) | Provides a shared workspace and offline verification suite for the three components. The product management workflow is in design. |
 
+## Browser game
+
+[Play Numbraid](https://numbraid.kousukekikuchi1984.workers.dev/) — Connect matching numbers in eight directions and chain merges to build larger numbers.
+
 ## Focus Areas
 
 - Mission-critical backend design: correctness, idempotency, re-execution, and auditability

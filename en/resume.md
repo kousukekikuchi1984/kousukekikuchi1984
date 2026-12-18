@@ -207,7 +207,7 @@ April 2014–January 2016
   I tested authenticated MCP reads and writes and agent handoffs in a private environment.
 - [Factorist](https://github.com/kousukekikuchi1984/Factorist) provides a shared workspace and offline checks
   for the three components. The product management workflow is in design.
-- Published Numbraid, a number-merging web puzzle. I assigned design and acceptance checks to one AI agent and implementation to another.
+- Published [Numbraid](https://numbraid.kousukekikuchi1984.workers.dev/), a number-merging web puzzle. I assigned design and acceptance checks to one AI agent and implementation to another.
 
 ## Education and Training
 

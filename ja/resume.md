@@ -211,7 +211,7 @@ Agent間の依頼と受付状況を記録する台帳と、停滞を検知する
 - [Allocist](https://github.com/kousukekikuchi1984/Allocist) では、契約・セキュリティ条件を満たす候補から利用枠や費用を考慮して実行先を推薦するRustルーターとオフラインCLIを実装した。実運用での費用削減効果は未測定。
 - [Contextist](https://github.com/kousukekikuchi1984/Contextist) では、目的・制約・決定・証跡を作業単位で保存する仕組みを試作した。個人環境でMCP経由の認証付き読み書きとAgent間の引き継ぎを検証した。
 - [Factorist](https://github.com/kousukekikuchi1984/Factorist) では、3つの部品を組み合わせて検証する作業環境とオフライン検証基盤を整備した。要求から検収までを管理する機能は構想段階にある。
-- 数字をつなぎ、合成と連鎖を楽しむパズル「Numbraid」をWeb公開した。設計・最終検収と実装を別のAI Agentに委譲する方式を試した。
+- 数字をつなぎ、合成と連鎖を楽しむパズル「[Numbraid](https://numbraid.kousukekikuchi1984.workers.dev/)」をWeb公開した。設計・最終検収と実装を別のAI Agentに委譲する方式を試した。
 
 ## 学歴・資格・研修
 
