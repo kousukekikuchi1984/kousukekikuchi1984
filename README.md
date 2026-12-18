@@ -82,6 +82,8 @@ Both résumé editions and their PDFs were updated on December 18, 2026.
 
 ## Selected Writing
 
+- Notes on the Control Plane for My Software Factory
+  https://zenn.dev/kou2kkkt/articles/9cc3ad263493e8
 - From a Bug Fix to a Software Factory
   https://zenn.dev/kou2kkkt/articles/10b13eef3b0046
 - Building Software Factories Beyond Code: Execution, Verification, and Learning Loops

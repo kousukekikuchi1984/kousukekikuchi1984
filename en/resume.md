@@ -223,6 +223,7 @@ April 2014–January 2016
 
 ## Selected Writing and Contributions
 
+- [Notes on the Control Plane for My Software Factory](https://zenn.dev/kou2kkkt/articles/9cc3ad263493e8) (Japanese, December 2026)
 - [From a Bug Fix to a Software Factory](https://zenn.dev/kou2kkkt/articles/10b13eef3b0046)
   (Japanese): specialized Agents, independent review, E2E testing, and human attention in a three-day experiment.
 - [Preserving How We Build, Beyond the Code](https://zenn.dev/kou2kkkt/articles/d52dca7e2a1872)

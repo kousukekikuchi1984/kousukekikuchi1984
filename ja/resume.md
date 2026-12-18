@@ -230,6 +230,7 @@ Agent間の依頼と受付状況を記録する台帳と、停滞を検知する
 
 ## 技術記事・翻訳
 
+- [自作Software Factory の制御基盤メモ](https://zenn.dev/kou2kkkt/articles/9cc3ad263493e8)（2026年12月12日公開）
 - [一つのbug対応を伸ばしたら、Software Factoryになった](https://zenn.dev/kou2kkkt/articles/10b13eef3b0046)
   役割別Agent、独立レビュー、E2E、品質確認、人間の注意力の制約を、約3日間の実践から整理。
 - [コードだけでなく、つくり方を残す](https://zenn.dev/kou2kkkt/articles/d52dca7e2a1872)
