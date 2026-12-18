@@ -17,7 +17,8 @@ against a one-hour SLA, prevented accounting misstatements before release, and i
 the causes of MySQL fsync bottlenecks, deadlocks, and growing memory usage.
 I contributed design/code reviews for a team of about ten and led subprojects of three to four.
 
-At NTT-ME, I am an IC responsible for post-transfer system improvement. I restored a serverless
+At NTT-ME, I make architecture, security, and release decisions for the AI Property Resilience
+business, which generates approximately JPY 400 million in revenue. I restored a serverless
 DWH, completing implementation, infrastructure, and data validation in five working days,
 and reconciled Terraform configuration. I use workload and response requirements to review
 AWS capacity and operating costs. I designed and piloted a Software Factory that assigns
@@ -46,9 +47,10 @@ Architect roles as an IC.
 June 2026–Present
 
 Social Infrastructure Design Department, AI Property Resilience Business.
-Individual contributor responsible for platform engineering and technical problem solving,
-working with the PdM and TL/PM during the post-transfer operation and improvement of the service.
-The system uses microservices.
+As an individual contributor, I make technical decisions for this business (approximately JPY 400 million in revenue).
+I work with the product manager and tech lead/project manager to set design direction across microservices,
+select security controls, and define what we need to verify before each release.
+I also implement, test, and operate the platform following its transfer from Tractable.
 
 #### Serverless DWH restoration
 
