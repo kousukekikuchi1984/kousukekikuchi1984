@@ -21,7 +21,16 @@ Currently: NTT-ME Corporation / AI Property Resilience Business
 
 ## Software Factory projects
 
-[Delegist](https://github.com/kousukekikuchi1984/Delegist) hands a task to a coding agent and leaves a bounded receipt for the host to verify. [Contextist](https://github.com/kousukekikuchi1984/Contextist) keeps objectives, constraints, decisions, and evidence with the work so a replacement agent can pick up where it left off. [Allocist](https://github.com/kousukekikuchi1984/Allocist) is the design for choosing compute under explicit policies for capability, quotas, cost, and security. Each addresses a separate part of the same workflow.
+I build tools for handing work between AI agents while keeping decisions and verification traceable.
+In one live trial, Grok Bot delegated a change to Codex and independently checked all seven cases.
+[Trial results](https://github.com/kousukekikuchi1984/Delegist/issues/18#issuecomment-7620862080)
+
+| Project | What it does |
+| --- | --- |
+| [Contextist](https://github.com/kousukekikuchi1984/Contextist) | Stores objectives, constraints, decisions and evidence so another agent can resume by work ID. |
+| [Allocist](https://github.com/kousukekikuchi1984/Allocist) | Recommends, defers or rejects a route using a Rust policy engine that checks security and contract limits before cost. |
+| [Delegist](https://github.com/kousukekikuchi1984/Delegist) | Runs one agent turn over ACP and returns a receipt of at most 384 bytes, including an explicit unknown outcome. |
+| [Factorist](https://github.com/kousukekikuchi1984/Factorist) | Provides a shared workspace and offline verification suite for the three components. The product management workflow is in design. |
 
 ## Focus Areas
 
@@ -57,9 +66,10 @@ and release-strategy changes remain proposals, with human ownership of design de
 
 I used a Lean / Veil proof of concept to find a concurrency counterexample and revise
 the design for preventing duplicate processing. The proposed change is still unmerged.
+I used Alloy to evaluate the conditions behind IAM findings.
 I also introduced a handoff ledger to track requests between agents and detect delays.
 
-Both résumé editions and their PDFs were updated on December 10, 2026.
+Both résumé editions and their PDFs were updated on December 18, 2026.
 
 ## Document Balance
 

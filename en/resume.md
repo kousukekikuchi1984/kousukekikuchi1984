@@ -4,7 +4,7 @@ Backend / Full-stack Engineer | Software Design, Data Integrity, Architecture
 
 Nishinomiya, Hyogo, Japan · [GitHub](https://github.com/kousukekikuchi1984)
 
-Last updated: December 10, 2026
+Last updated: December 18, 2026
 
 ## Summary
 
@@ -97,6 +97,8 @@ The system uses microservices.
   Usability requirements are still under review.
 
 #### Shared specifications and formal verification
+
+- Modeled IAM permissions in Alloy to explain when an unacceptable state could be reached and why a finding warranted remediation.
 
 - Identified how isolated security fixes can widen differences between services. Chose a
   shared specification for authentication and protection controls, which is still in development.
@@ -195,12 +197,17 @@ April 2014–January 2016
 
 ## Independent Projects
 
-- [Delegist](https://github.com/kousukekikuchi1984/Delegist) separates agent selection from
-  execution. I built a Rust CLI that runs one turn on a specified coding agent without
-  an extra model call and returns a JSON receipt of at most 384 bytes. It distinguishes
-  completion, failure, and unknown outcomes so the caller can reconcile work before retrying.
-  CI passed on x86_64 and ARM64 for Linux and macOS, and one live Codex smoke test passed.
-  Policy-based compute allocation (Allocist) is a separate concept. Cost savings in regular use remain unmeasured.
+- [Delegist](https://github.com/kousukekikuchi1984/Delegist) runs one coding-agent turn via ACP.
+  My Rust CLI returns a JSON receipt of at most 384 bytes without extra model calls.
+  It distinguishes completion, failure and unknown outcomes to support safe retry decisions.
+  CI passed on Linux and macOS (x86_64 and ARM64). In one Grok Bot to Codex trial, all seven host checks passed.
+- [Allocist](https://github.com/kousukekikuchi1984/Allocist) is a Rust router and offline CLI.
+  It checks security and contract limits before ranking routes by quota and cost. Savings remain unmeasured.
+- [Contextist](https://github.com/kousukekikuchi1984/Contextist) persists work context.
+  I tested authenticated MCP reads and writes and agent handoffs in a private environment.
+- [Factorist](https://github.com/kousukekikuchi1984/Factorist) provides a shared workspace and offline checks
+  for the three components. The product management workflow is in design.
+- Published Numbraid, a number-merging web puzzle. I assigned design and acceptance checks to one AI agent and implementation to another.
 
 ## Education and Training
 
