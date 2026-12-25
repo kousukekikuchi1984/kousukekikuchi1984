@@ -4,7 +4,7 @@ Backend / Full-stack Engineer | Software Design, Data Integrity, Architecture
 
 Nishinomiya, Hyogo, Japan · [GitHub](https://github.com/kousukekikuchi1984)
 
-Last updated: December 18, 2026
+Last updated: December 25, 2026
 
 ## Summary
 
@@ -17,13 +17,14 @@ against a one-hour SLA, prevented accounting misstatements before release, and i
 the causes of MySQL fsync bottlenecks, deadlocks, and growing memory usage.
 I contributed design/code reviews for a team of about ten and led subprojects of three to four.
 
-At NTT-ME, I make architecture, security, and release decisions for the AI Property Resilience
-business, which generates approximately JPY 400 million in revenue. I restored a serverless
+At NTT-ME, I set and implement platform strategy for the AI Property Resilience business
+(approximately JPY 400 million in revenue). I restored a serverless
 DWH, completing implementation, infrastructure, and data validation in five working days,
 and reconciled Terraform configuration. I use workload and response requirements to review
 AWS capacity and operating costs. I designed and piloted a Software Factory that assigns
 issue triage and individual fixes to AI agents, with engineers responsible for design decisions
-and integrated verification. In a Lean / Veil proof of concept, a concurrency counterexample
+and integrated verification. I extended this approach to production operations by automating
+initial alert investigation and sharing findings with the team. In a Lean / Veil proof of concept, a concurrency counterexample
 informed a design change to prevent duplicate processing. I am pursuing Staff Engineer /
 Architect roles as an IC.
 
@@ -47,7 +48,7 @@ Architect roles as an IC.
 June 2026–Present
 
 Social Infrastructure Design Department, AI Property Resilience Business.
-As an individual contributor, I make technical decisions for this business (approximately JPY 400 million in revenue).
+As an individual contributor, I lead platform design and technology selection across services.
 I work with the product manager and tech lead/project manager to set design direction across microservices,
 select security controls, and define what we need to verify before each release.
 I also implement, test, and operate the platform following its transfer from Tractable.
@@ -84,6 +85,8 @@ I also implement, test, and operate the platform following its transfer from Tra
 
 #### Security and operational risk
 
+- Revised access controls for users working from changing locations. Required multi-factor
+  authentication for privileged access and introduced sign-in threat detection in audit mode.
 - Contributed architecture and security/release decisions to team production delivery.
   Implemented image-input restrictions and WAF audit logging. Tested two parts of the
   GuardDuty-triggered containment flow separately. Full real-event E2E through
@@ -111,6 +114,9 @@ I also implement, test, and operate the platform following its transfer from Tra
 
 #### Software Factory and technical governance
 
+- Automated initial investigation of production alerts, redaction, and team notifications.
+  In the first week, the team received four alert summaries and four troubleshooting notes.
+  A human reviewer checks that customer and personal names have been removed.
 - Review and integration checks limited how quickly parallel fixes could reach production.
   Designed issue triage and delegated individual fixes and verification to AI agents.
   Engineers retained design decisions, integrated verification, and release approval.
